@@ -1,0 +1,215 @@
+/* Dark Theme Styles - Full Dark Mode */
+
+/* Root and Background Colors */
+.root {
+    -fx-background-color: #121212;
+}
+
+.background-light {
+    -fx-background-color: #121212;
+}
+
+.background-white {
+    -fx-background-color: #1e1e1e;
+}
+
+/* Keep login screen orange in dark mode - don't override login-root */
+.login-root {
+    -fx-background-color: #F47C26;
+}
+
+/* Card Backgrounds */
+.card {
+    -fx-background-color: #1e1e1e;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0, 0, 3);
+}
+
+/* Text Colors */
+.text-primary {
+    -fx-text-fill: #e0e0e0;
+}
+
+.text-secondary {
+    -fx-text-fill: #9e9e9e;
+}
+
+.text-white {
+    -fx-text-fill: #ffffff;
+}
+
+/* Table Styles */
+.table-background {
+    -fx-background-color: #1a1a1a;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #1e1e1e;
+}
+
+.table-row-cell:even {
+    -fx-background-color: #242424;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #2d4a5e;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #2a2a2a;
+}
+
+/* TextField Styles */
+.text-field-light {
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: #e0e0e0;
+}
+
+.text-field-light:focused {
+    -fx-background-color: #2a2a2a;
+    -fx-border-color: #2196F3;
+}
+
+/* Button Styles */
+.button-light {
+    -fx-background-color: rgba(255,255,255,0.2);
+    -fx-text-fill: white;
+}
+
+.button-light:hover {
+    -fx-background-color: rgba(255,255,255,0.3);
+}
+
+/* Navigation Bar */
+.nav-bar {
+    -fx-background-color: rgba(0,0,0,0.3);
+}
+
+/* Status Labels */
+.status-label {
+    -fx-text-fill: #9e9e9e;
+}
+
+/* Search Field */
+.search-field-light {
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: #e0e0e0;
+}
+
+/* Override ALL backgrounds for dark theme - using very specific selectors */
+BorderPane {
+    -fx-background-color: #121212;
+}
+
+/* Override VBox backgrounds */
+VBox {
+    -fx-background-color: transparent;
+}
+
+/* Override specific VBox styles that have white backgrounds */
+BorderPane > VBox,
+BorderPane > VBox > VBox {
+    -fx-background-color: transparent;
+}
+
+/* Override white card backgrounds */
+BorderPane > VBox > VBox[style*="white"],
+BorderPane > VBox > VBox[style*="#ffffff"],
+BorderPane > VBox > VBox[style*="#f5f7fa"],
+BorderPane > VBox > VBox[style*="#fafafa"] {
+    -fx-background-color: #1e1e1e;
+}
+
+/* Table View Dark Theme */
+.table-view {
+    -fx-background-color: #1a1a1a;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #2a2a2a;
+}
+
+.table-view .column-header {
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: #e0e0e0;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #e0e0e0;
+    -fx-border-color: #2a2a2a;
+    -fx-background-color: transparent;
+}
+
+/* Label Dark Theme - but keep white text on gradient headers */
+Label {
+    -fx-text-fill: #e0e0e0;
+}
+
+/* Keep white text on gradient backgrounds */
+VBox[style*="linear-gradient"] Label,
+HBox[style*="linear-gradient"] Label {
+    -fx-text-fill: white;
+}
+
+/* TextField Dark Theme */
+TextField {
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: #e0e0e0;
+}
+
+.text-field:focused {
+    -fx-background-color: #2a2a2a;
+    -fx-border-color: #2196F3;
+}
+
+/* ComboBox Dark Theme */
+ComboBox {
+    -fx-background-color: #2a2a2a;
+}
+
+ComboBox .text-input {
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: #e0e0e0;
+}
+
+/* ChoiceBox Dark Theme */
+ChoiceBox {
+    -fx-background-color: #2a2a2a;
+}
+
+/* DatePicker Dark Theme */
+DatePicker {
+    -fx-background-color: #2a2a2a;
+}
+
+DatePicker .text-field {
+    -fx-background-color: #2a2a2a;
+    -fx-text-fill: #e0e0e0;
+}
+
+/* Separator Dark Theme */
+Separator {
+    -fx-background-color: #3a3a3a;
+}
+
+/* Dark orange gradient for headers (darker version) */
+VBox[style*="linear-gradient"][style*="#ff8a1f"] {
+    -fx-background-color: linear-gradient(to right, #cc6f1a, #cc7f33);
+}
+
+/* Dark green accents */
+.primary-button-green {
+    -fx-background-color: #1a5a1a;
+}
+
+.primary-button-green:hover {
+    -fx-background-color: #2d7a2d;
+}
+
+/* Force dark backgrounds on all white elements */
+* {
+    -fx-control-inner-background: #2a2a2a;
+}
+
+/* Override specific inline style patterns - JavaFX doesn't support attribute selectors well,
+   so we need to use a different approach. We'll use CSS classes instead. */

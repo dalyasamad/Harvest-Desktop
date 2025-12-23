@@ -1,0 +1,19 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/harvest_jt
+    username: postgres
+    password: 2006
+  jpa:
+    hibernate:
+      ddl-auto: update   # for dev; use validate in prod
+    show-sql: true
+    properties:
+      hibernate.format_sql: true
+
+jwt:
+  secret: mySecretKeyForJWTTokenGenerationMustBeAtLeast256BitsLongForHS512Algorithm
+  expiration: 86400000  # 24 hours in milliseconds
+

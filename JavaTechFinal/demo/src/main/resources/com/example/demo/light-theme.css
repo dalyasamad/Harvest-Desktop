@@ -1,0 +1,99 @@
+/* Light Theme Styles */
+
+/* Root and Background Colors - but not for login */
+.root:not(.login-root) {
+    -fx-background-color: #f5f7fa;
+}
+
+/* Keep login screen orange - higher specificity */
+VBox.login-root,
+.login-root {
+    -fx-background-color: #F47C26;
+}
+
+.background-light {
+    -fx-background-color: #f5f7fa;
+}
+
+.background-white {
+    -fx-background-color: #ffffff;
+}
+
+/* Card Backgrounds */
+.card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 3);
+}
+
+/* Text Colors */
+.text-primary {
+    -fx-text-fill: #2c3e50;
+}
+
+.text-secondary {
+    -fx-text-fill: #6b7280;
+}
+
+.text-white {
+    -fx-text-fill: #ffffff;
+}
+
+/* Table Styles */
+.table-background {
+    -fx-background-color: #fafafa;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #ffffff;
+}
+
+.table-row-cell:even {
+    -fx-background-color: #f9fafb;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #e3f2fd;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #f3f4f6;
+}
+
+/* TextField Styles */
+.text-field-light {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #1f2937;
+}
+
+.text-field-light:focused {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #2196F3;
+}
+
+/* Button Styles */
+.button-light {
+    -fx-background-color: rgba(255,255,255,0.2);
+    -fx-text-fill: white;
+}
+
+.button-light:hover {
+    -fx-background-color: rgba(255,255,255,0.3);
+}
+
+/* Navigation Bar */
+.nav-bar {
+    -fx-background-color: rgba(0,0,0,0.1);
+}
+
+/* Status Labels */
+.status-label {
+    -fx-text-fill: #6b7280;
+}
+
+/* Search Field */
+.search-field-light {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #1f2937;
+}
+

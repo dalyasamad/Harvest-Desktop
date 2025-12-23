@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.paint.Color?>
+
+<!-- Registration screen FXML layout -->
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.demo.RegisterController"
+      alignment="CENTER"
+      spacing="16"
+      styleClass="register-root">
+
+    <children>
+        <!-- Main registration card -->
+        <VBox spacing="12" alignment="CENTER" styleClass="register-card" maxWidth="400">
+            <Label text="Create Account 🌿" styleClass="register-title"/>
+            <Label text="Join the Harvest system and grow with us" styleClass="register-subtitle"/>
+
+            <!-- Registration form fields -->
+            <VBox spacing="6" maxWidth="300">
+                <Label text="Full name" styleClass="field-label"/>
+                <TextField fx:id="fullNameField" promptText="e.g. Dalya Samad" styleClass="form-field"/>
+            </VBox>
+
+            <VBox spacing="6" maxWidth="300">
+                <Label text="Email" styleClass="field-label"/>
+                <TextField fx:id="emailField" promptText="your@email.com" styleClass="form-field"/>
+            </VBox>
+
+            <VBox spacing="6" maxWidth="300">
+                <Label text="Password" styleClass="field-label"/>
+                <PasswordField fx:id="passwordField" promptText="Choose a password" styleClass="form-field"/>
+            </VBox>
+
+            <VBox spacing="6" maxWidth="300">
+                <Label text="Role" styleClass="field-label"/>
+                <ChoiceBox fx:id="roleChoice" maxWidth="300" styleClass="choice-box"/>
+            </VBox>
+
+            <!-- Supplier-specific fields (phone and address) -->
+            <VBox spacing="6" maxWidth="300" fx:id="phoneContainer" visible="false" managed="false">
+                <Label text="Phone" styleClass="field-label"/>
+                <TextField fx:id="phoneField" promptText="e.g. +1234567890" styleClass="form-field"/>
+            </VBox>
+
+            <VBox spacing="6" maxWidth="300" fx:id="addressContainer" visible="false" managed="false">
+                <Label text="Address" styleClass="field-label"/>
+                <TextField fx:id="addressField" promptText="e.g. 123 Main St, City, State" styleClass="form-field"/>
+            </VBox>
+
+            <!-- Create account button -->
+            <Button fx:id="createAccountButton"
+                    text="Create Account"
+                    onAction="#onCreateAccount"
+                    maxWidth="300"
+                    styleClass="primary-button"/>
+
+            <!-- Sign in link -->
+            <Hyperlink fx:id="signInLink"
+                       text="Already have an account? Sign in"
+                       onAction="#onSignIn"
+                       styleClass="small-link"/>
+
+        </VBox>
+    </children>
+
+    <padding>
+        <Insets top="35" right="35" bottom="35" left="35"/>
+    </padding>
+</VBox>

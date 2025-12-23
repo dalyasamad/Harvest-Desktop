@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.Region?>
+
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.demo.OrderSuccessDialogController"
+      spacing="20"
+      style="-fx-background-color: #ffffff; -fx-padding: 30; -fx-background-radius: 12; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 15, 0, 0, 5);">
+    
+    <VBox spacing="8" alignment="CENTER">
+        <Label text="✅ Order Confirmed!" 
+               style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #1f8a46;"/>
+        <Label text="Your order has been successfully created" 
+               style="-fx-font-size: 14px; -fx-text-fill: #6b7280;"/>
+    </VBox>
+    
+    <VBox spacing="8" style="-fx-background-color: #f5f7fa; -fx-background-radius: 8; -fx-padding: 20;">
+        <Label text="Order Details" style="-fx-font-weight: bold; -fx-font-size: 16px; -fx-text-fill: #374151;"/>
+        <HBox spacing="10">
+            <Label text="Order ID:" style="-fx-font-weight: bold; -fx-text-fill: #6b7280;"/>
+            <Label fx:id="orderIdLabel" text="-" style="-fx-text-fill: #2c3e50;"/>
+        </HBox>
+        <HBox spacing="10">
+            <Label text="Total Amount:" style="-fx-font-weight: bold; -fx-text-fill: #6b7280;"/>
+            <Label fx:id="totalLabel" text="$0.00" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #1f8a46;"/>
+        </HBox>
+    </VBox>
+    
+    <Label text="An invoice will be generated automatically once your order is confirmed by the supplier." 
+           style="-fx-text-fill: #374151; -fx-font-size: 13px; -fx-wrap-text: true;"/>
+    
+    <HBox spacing="15" alignment="CENTER">
+        <Button fx:id="okButton" text="Done" 
+                onAction="#onOk"
+                style="-fx-background-color: linear-gradient(to right, #1f8a46, #2E7D32); -fx-text-fill: white; -fx-background-radius: 25; -fx-padding: 12 40; -fx-font-size: 14px; -fx-font-weight: 600; -fx-cursor: hand; -fx-effect: dropshadow(gaussian, rgba(31,138,70,0.4), 8, 0, 0, 3);"/>
+    </HBox>
+</VBox>
+
